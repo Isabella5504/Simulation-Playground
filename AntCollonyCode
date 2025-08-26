@@ -1,0 +1,21 @@
+# Simulation-Playground
+ap com sci 1 copied code
+
+//numberOfAnts = 300
+//antSpeed = 200
+
+//environmentCellSize = 20
+//numberOfAnts = 200
+//pheromoneEvaporationRate = 100
+//pheromoneDepositRate = 400
+
+//homePheromoneDepositRate = 1000
+//foodPheromoneDepositRate = 1000
+//homePheromoneEvaporationRate = 500
+//foodPheromoneEvaporationRate = 1000
+
+//environmentCellSize = 200
+//numberOfAnts = 1000
+
+//numberOfAnts = 20
+//antSpeed = 2
